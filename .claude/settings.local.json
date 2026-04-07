@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm --version)",
+      "Bash(npm --version)",
+      "Bash(corepack enable:*)",
+      "Bash(corepack prepare:*)",
+      "Bash(npx --yes create-next-app@latest . --typescript --app --src-dir --tailwind --eslint --no-import-alias --use-npm --turbopack --yes)"
+    ]
+  }
+}
